@@ -1,8 +1,8 @@
 # Overview
 
-[[Index]]
+* [[Index]]
 
-[[Chapter 4]]
+* [[Chapter 4]]
 
-[[Chapter 7]]
+* [[Chapter 7]]
 
